@@ -1,0 +1,7 @@
+{
+  "name": "Wijkraad Heusdenhout 1",
+  "description": "De officiële website voor Wijkraad Heusdenhout met nieuws, projecten, activiteiten en een meldpunt voor bewoners.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
